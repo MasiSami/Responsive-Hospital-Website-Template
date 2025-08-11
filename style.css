@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    height: 100px;
+    width: 100px;
+}
+
+#navbarNavDropdown a {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#navbarNavDropdown a:hover {
+    color: rgb(6, 202, 192);
+}
+
+.call-icon {
+    height: 40px;
+    width: 40px;
+}
+
+.navbar-expand-lg .navbar-collapse {
+    justify-content: end;
+}
+
+.num {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0px 20px;
+    margin-top: 0px;
+}
+
+.slider-img {
+    width: 100%;
+    /* height: 500px; */
+}
+
+.OurServices{
+    color: rgb(2, 2, 123);
+}
+
+.my_img {
+    max-width: 100%;
+}
+
+.our-services .item {
+    height: 150px;
+    max-width: 250px;
+}
+
+.card {
+    padding: 10px;
+    border: 10px solid rgb(255, 255, 255);
+    border-radius: 25px;
+}
+
+.card img {
+    border-radius: 25px;
+}
+
+.Learn_more {
+    text-decoration: none;
+    color: rgb(6, 202, 192);
+}
+
+.Emergancy_num {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0px 20px;
+    margin-top: -30px;
+    margin-left: 25px;
+}
+
+
+.floating-img {
+    animation-name: floating-img;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+
+.floating-img img {
+    max-width: 100%;
+}
+
+@keyframes floating-img {
+    0% {
+        transform: translate(0, 0px);
+    }
+
+    50% {
+        transform: translate(0, 15px);
+    }
+
+    100% {
+        transform: translate(0, -0px);
+    }
+}
+
+
+.read_more{
+    text-decoration: none;
+    /* border: 1px solid white; */
+    padding: 10px;
+    border-radius: 5px;
+    background: linear-gradient(to left, rgb(2, 49, 203) 50%, rgb(6, 202, 192) 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: all .2s ease-out;
+}
+.read_more:hover {
+    background-position: left bottom;
+}
+
+.SERVICES{
+    color: rgb(2, 2, 123);
+
+}
+.services::before{
+    content: "";
+    background: rgb(2,2,123);
+    width: 50px;
+    position: relative;
+    top: 25PX   ;
+    height: 3px;
+    left: -60PX;
+    display: flex;
+
+}
+.services::AFTER{
+    content: "";
+    background: rgb(2, 2, 123);
+    width: 50px;
+    position: relative;
+    top: -16PX   ;
+    height: 3px;
+    LEFT: 191PX;
+    display: flex;
+
+}
+    
